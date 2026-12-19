@@ -22,22 +22,22 @@
 \contentsline {section}{\numberline {4.1}Idee}{7}{section.4.1}%
 \contentsline {section}{\numberline {4.2}Spielübersicht}{7}{section.4.2}%
 \contentsline {subsection}{\numberline {4.2.1}Aufbau}{7}{subsection.4.2.1}%
-\contentsline {subsection}{\numberline {4.2.2}Spielbrett}{9}{subsection.4.2.2}%
-\contentsline {subsection}{\numberline {4.2.3}Karten}{10}{subsection.4.2.3}%
-\contentsline {subsection}{\numberline {4.2.4}Design}{12}{subsection.4.2.4}%
-\contentsline {section}{\numberline {4.3}1 .Prototyp}{12}{section.4.3}%
+\contentsline {subsection}{\numberline {4.2.2}Spielbrett}{8}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Karten}{9}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Design}{11}{subsection.4.2.4}%
+\contentsline {section}{\numberline {4.3}1 .Prototyp}{11}{section.4.3}%
 \contentsline {subsection}{\numberline {4.3.1}Aufbau}{12}{subsection.4.3.1}%
 \contentsline {subsection}{\numberline {4.3.2}Beobachtungen beim Spieltest}{13}{subsection.4.3.2}%
 \contentsline {section}{\numberline {4.4}2. Prototyp}{13}{section.4.4}%
 \contentsline {subsection}{\numberline {4.4.1}Aufbau}{14}{subsection.4.4.1}%
 \contentsline {subsection}{\numberline {4.4.2}Regelanpassungen}{14}{subsection.4.4.2}%
 \contentsline {subsection}{\numberline {4.4.3}Beobachtungen beim Spieltest}{14}{subsection.4.4.3}%
-\contentsline {section}{\numberline {4.5}Finale Version}{15}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}Aufbau}{15}{subsection.4.5.1}%
+\contentsline {section}{\numberline {4.5}Finale Version}{14}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Aufbau}{14}{subsection.4.5.1}%
 \contentsline {subsection}{\numberline {4.5.2}Regelanpassungen}{15}{subsection.4.5.2}%
 \contentsline {section}{\numberline {4.6}Beobachtungen beim Spieltest der finalen Version}{15}{section.4.6}%
 \contentsline {chapter}{\chapternumberline {5}Auswertung}{17}{chapter.5}%
 \contentsline {chapter}{\chapternumberline {6}Konklusion}{19}{chapter.6}%
-\contentsline {chapter}{Abbildungsverzeichnis}{21}{chapter*.31}%
-\contentsline {chapter}{Tabellenverzeichnis}{23}{chapter*.32}%
-\contentsline {chapter}{Literaturverzeichnis}{25}{chapter*.34}%
+\contentsline {chapter}{Abbildungsverzeichnis}{21}{chapter*.44}%
+\contentsline {chapter}{Tabellenverzeichnis}{23}{chapter*.45}%
+\contentsline {chapter}{Literaturverzeichnis}{25}{chapter*.47}%

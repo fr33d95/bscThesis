@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 12:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  19 DEC 2026 12:58
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1598,35 +1598,35 @@ Writing index file thesis.idx
 \glo@main@file=\write7
 \openout7 = `thesis.glo'.
 
-Package glossaries Info: Writing glossary file thesis.glo on input line 45.
+Package glossaries Info: Writing glossary file thesis.glo on input line 56.
 \glo@acronym@file=\write8
 \openout8 = `thesis.acn'.
 
-Package glossaries Info: Writing glossary file thesis.acn on input line 45.
+Package glossaries Info: Writing glossary file thesis.acn on input line 56.
 (thesis.aux
 Package babel Info: 'naustrian' activates 'german' shorthands.
 (babel)             Reported on input line 19.
 )
 \openout1 = `thesis.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 88.
-LaTeX Font Info:    ... okay on input line 88.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1688,13 +1688,13 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 df-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-LaTeX Info: Redefining \microtypecontext on input line 88.
-Package microtype Info: Applying patch `item' on input line 88.
-Package microtype Info: Applying patch `toc' on input line 88.
-Package microtype Info: Applying patch `eqnum' on input line 88.
-Package microtype Info: Applying patch `footnote' on input line 88.
-Package microtype Info: Applying patch `verbatim' on input line 88.
-LaTeX Info: Redefining \microtypesetup on input line 88.
+LaTeX Info: Redefining \microtypecontext on input line 99.
+Package microtype Info: Applying patch `item' on input line 99.
+Package microtype Info: Applying patch `toc' on input line 99.
+Package microtype Info: Applying patch `eqnum' on input line 99.
+Package microtype Info: Applying patch `footnote' on input line 99.
+Package microtype Info: Applying patch `verbatim' on input line 99.
+LaTeX Info: Redefining \microtypesetup on input line 99.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1722,7 +1722,7 @@ Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )
 Package caption Info: supertabular package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 88.
+Package hyperref Info: Link coloring OFF on input line 99.
  (thesis.out) (thesis.out)
 \@outlinefile=\write9
 \openout9 = `thesis.out'.
@@ -1760,8 +1760,8 @@ Package babel Info: Main language set to 'naustrian'.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 9
-4.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
+05.
 
 (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -1770,77 +1770,77 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmss' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Trying to load font information for T1+phv on input line 94
-.
+LaTeX Font Info:    Trying to load font information for T1+phv on input line 10
+5.
 
 (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1phv.fd
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 )
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 10.40245pt on input line 94.
+(Font)              scaled to size 10.40245pt on input line 105.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `phv' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 28.49991pt on input line 94.
+(Font)              scaled to size 28.49991pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <30> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 94.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 28.49991pt on input line 94.
+(Font)              scaled to size 28.49991pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 18.99994pt on input line 94.
+(Font)              scaled to size 18.99994pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <20> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 94.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 18.99994pt on input line 94.
+(Font)              scaled to size 18.99994pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 16.14995pt on input line 94.
+(Font)              scaled to size 16.14995pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 11.39996pt on input line 94.
+(Font)              scaled to size 11.39996pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <17> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 94.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 16.14995pt on input line 94.
+(Font)              scaled to size 16.14995pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 13.29996pt on input line 94.
+(Font)              scaled to size 13.29996pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <14> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 94.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
-(Font)              scaled to size 13.29996pt on input line 94.
+(Font)              scaled to size 13.29996pt on input line 105.
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
-(Font)              scaled to size 10.44997pt on input line 94.
-LaTeX Font Info:    Calculating math sizes for size <11> on input line 94.
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 9
-4.
+(Font)              scaled to size 10.44997pt on input line 105.
+LaTeX Font Info:    Calculating math sizes for size <11> on input line 105.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1
+05.
  (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 9
-4.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
+05.
 (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-94.
+105.
 
 (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-94.
+105.
 
 (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <11> on input line 94.
+(Font)              <11> on input line 105.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.69997> on input line 94.
+(Font)              <7.69997> on input line 105.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.5> on input line 94.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 94.
-
+(Font)              <5.5> on input line 105.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 105
+.
 
 (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.f
 d
@@ -1850,8 +1850,8 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 a.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 94.
-
+LaTeX Font Info:    Trying to load font information for U+msb on input line 105
+.
 
 (C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.f
 d
@@ -1864,24 +1864,24 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 <graphics/Logo-schwarz.pdf, id=86, 380.32086pt x 57.013pt>
 File: graphics/Logo-schwarz.pdf Graphic file (type pdf)
 <use graphics/Logo-schwarz.pdf>
-Package pdftex.def Info: graphics/Logo-schwarz.pdf  used on input line 94.
+Package pdftex.def Info: graphics/Logo-schwarz.pdf  used on input line 105.
 (pdftex.def)             Requested size: 208.7825pt x 31.29802pt.
 
 
 Class memoir Warning: The material used in the headers is too large
 (35.3779pt) for the given head height (31.29802pt), it is recommended to
 either increase the head height or redesign the header
-(in both cases you will find help in the memoir manual). on input line 94.
+(in both cases you will find help in the memoir manual). on input line 105.
 
 
 Overfull \vbox (4.07988pt too high) has occurred while \output is active []
 
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 94.
+(Font)              <10.95> on input line 105.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 94.
+(Font)              <8> on input line 105.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 94.
+(Font)              <6> on input line 105.
 
 [1
 
@@ -1929,7 +1929,7 @@ ers/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}{C:
 
 File: graphics/Logo-schwarz.pdf Graphic file (type pdf)
 <use graphics/Logo-schwarz.pdf>
-Package pdftex.def Info: graphics/Logo-schwarz.pdf  used on input line 95.
+Package pdftex.def Info: graphics/Logo-schwarz.pdf  used on input line 106.
 (pdftex.def)             Requested size: 208.7825pt x 31.29802pt.
 
 Overfull \vbox (4.07988pt too high) has occurred while \output is active []
@@ -1942,7 +1942,7 @@ Overfull \vbox (4.07988pt too high) has occurred while \output is active []
 
 ]
 Package hyperref Info: bookmark level for unknown todo defaults to 0 on input l
-ine 99.
+ine 110.
  [5
 
 
@@ -1993,79 +1993,88 @@ LaTeX Warning: Marginpar on page 5 moved by 22.71552pt.
 
 ]
 Kapitel 4.
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 1
-61.
-(C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
-File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-[7{C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-m
-athit.enc}{C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/enc/dvips
-/lm/lm-rm.enc}{C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/enc/d
-vips/lm/lm-mathsy.enc}{C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fon
-ts/enc/dvips/lm/lm-ts1.enc}]
-<graphics/FinalBoard.png, id=237, 1267.73625pt x 917.4275pt>
+[7]
+<graphics/FinalBoard.png, id=235, 1267.73625pt x 917.4275pt>
 File: graphics/FinalBoard.png Graphic file (type png)
 <use graphics/FinalBoard.png>
-Package pdftex.def Info: graphics/FinalBoard.png  used on input line 169.
+Package pdftex.def Info: graphics/FinalBoard.png  used on input line 180.
 (pdftex.def)             Requested size: 418.25368pt x 302.68202pt.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 5008) has occurred while \output is active []
 
 Package microtype Info: Character `029' is missing
 (microtype)             in font `T1/lmr/m/sc/10.95'.
 (microtype)             Ignoring protrusion settings for this character.
 Package babel Info: 'naustrian' activates 'german' shorthands.
-(babel)             Reported on input line 173.
- [8]
-[9 <./graphics/FinalBoard.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 182--183
+(babel)             Reported on input line 186.
+ [8 <./graphics/FinalBoard.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 193--194
 
  []
 
-<graphics/Kraftwerke.png, id=261, 243.91125pt x 201.1515pt>
+<graphics/Kraftwerke.png, id=259, 243.91125pt x 201.1515pt>
 File: graphics/Kraftwerke.png Graphic file (type png)
 <use graphics/Kraftwerke.png>
-Package pdftex.def Info: graphics/Kraftwerke.png  used on input line 189.
+Package pdftex.def Info: graphics/Kraftwerke.png  used on input line 200.
 (pdftex.def)             Requested size: 113.81102pt x 93.85982pt.
-<graphics/Produktion.png, id=262, 312.56775pt x 204.765pt>
+<graphics/Produktion.png, id=260, 312.56775pt x 204.765pt>
 File: graphics/Produktion.png Graphic file (type png)
 <use graphics/Produktion.png>
-Package pdftex.def Info: graphics/Produktion.png  used on input line 197.
+Package pdftex.def Info: graphics/Produktion.png  used on input line 208.
 (pdftex.def)             Requested size: 142.26378pt x 93.19632pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 201--207
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [9 <./graphics/Kraftwerke.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 212--218
 
  []
 
-[10 <./graphics/Kraftwerke.png> <./graphics/Produktion.png>]
-<graphics/Wald.png, id=272, 327.624pt x 211.38976pt>
+<graphics/Wald.png, id=275, 327.624pt x 211.38976pt>
 File: graphics/Wald.png Graphic file (type png)
 <use graphics/Wald.png>
-Package pdftex.def Info: graphics/Wald.png  used on input line 210.
+Package pdftex.def Info: graphics/Wald.png  used on input line 221.
 (pdftex.def)             Requested size: 142.26378pt x 91.79251pt.
-<graphics/FusionCard.png, id=274, 223.58531pt x 311.66437pt>
+<graphics/FusionCard.png, id=277, 223.58531pt x 311.66437pt>
 File: graphics/FusionCard.png Graphic file (type png)
 <use graphics/FusionCard.png>
-Package pdftex.def Info: graphics/FusionCard.png  used on input line 218.
+Package pdftex.def Info: graphics/FusionCard.png  used on input line 229.
 (pdftex.def)             Requested size: 65.44133pt x 91.22209pt.
- [11 <./graphics/Wald.png> <./graphics/FusionCard.png>]
-<graphics/Firstprototype.png, id=284, 432.86719pt x 282.30469pt>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [10 <./graphics/Produktion.png> <./graphics/Wald.png>]
+<graphics/Firstprototype.png, id=288, 432.86719pt x 282.30469pt>
 File: graphics/Firstprototype.png Graphic file (type png)
 <use graphics/Firstprototype.png>
-Package pdftex.def Info: graphics/Firstprototype.png  used on input line 232.
+Package pdftex.def Info: graphics/Firstprototype.png  used on input line 243.
 (pdftex.def)             Requested size: 418.25368pt x 272.78415pt.
- [12 <./graphics/Firstprototype.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 247--252
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [11 <./graphics/FusionCard.png>]
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 2
+49.
+
+(C:\Users\DavidVyhnalik\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
+File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+[12{C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-
+ts1.enc} <./graphics/Firstprototype.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 258--263
 
  []
 
-[13]
-<graphics/SecondPrototype.png, id=298, 582.67688pt x 252.19218pt>
+<graphics/SecondPrototype.png, id=305, 582.67688pt x 252.19218pt>
 File: graphics/SecondPrototype.png Graphic file (type png)
 <use graphics/SecondPrototype.png>
-Package pdftex.def Info: graphics/SecondPrototype.png  used on input line 258.
+Package pdftex.def Info: graphics/SecondPrototype.png  used on input line 269.
 (pdftex.def)             Requested size: 418.25368pt x 181.03178pt.
- [14 <./graphics/SecondPrototype.png>] [15] [16
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [13]
+[14 <./graphics/SecondPrototype.png>] [15] [16
 
 ]
 Kapitel 5.
@@ -2090,7 +2099,7 @@ bibitemlist
 Class memoir Warning: The material used in the headers is too large
 (35.3779pt) for the given head height (13.6pt), it is recommended to
 either increase the head height or redesign the header
-(in both cases you will find help in the memoir manual). on input line 316.
+(in both cases you will find help in the memoir manual). on input line 327.
 
 [25]
 No complaints by nag.
@@ -2108,38 +2117,33 @@ No complaints by nag.
 LaTeX2e <2026-11-01>
 L3 programming layer <2020/03/25>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `thesis.out' has not changed.
-(rerunfilecheck)             Checksum: 4EEA918076B88657221E97B197795856;2660.
+(rerunfilecheck)             Checksum: C26398B6FD84AFC43D9492E6F0423783;2660.
  ) 
 Here is how much of TeX's memory you used:
- 41471 strings out of 467231
- 814055 string characters out of 5396946
- 1339817 words of memory out of 5000000
- 70073 multiletter control sequences out of 15000+600000
- 731692 words of font info for 182 fonts, out of 8000000 for 9000
+ 41489 strings out of 467231
+ 814257 string characters out of 5396946
+ 1339954 words of memory out of 5000000
+ 70081 multiletter control sequences out of 15000+600000
+ 737618 words of font info for 183 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 107i,16n,131p,2558b,1223s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 107i,16n,131p,2565b,1223s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/l
 mbx10.pfb><C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/pub
 lic/lm/lmbx12.pfb><C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/t
-ype1/public/lm/lmcsc10.pfb><C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTe
-X/fonts/type1/public/lm/lmmi10.pfb><C:/Users/DavidVyhnalik/AppData/Local/Progra
-ms/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/DavidVyhnalik/AppData/Local
-/Programs/MiKTeX/fonts/type1/public/lm/lmr17.pfb><C:/Users/DavidVyhnalik/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/DavidVyhnalik/
-AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/DavidV
-yhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/User
-s/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb>
-<C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/
-uhvb8a.pfb><C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/ur
-w/helvetic/uhvr8a.pfb>
-Output written on thesis.pdf (39 pages, 5525620 bytes).
+ype1/public/lm/lmbx8.pfb><C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/
+fonts/type1/public/lm/lmcsc10.pfb><C:/Users/DavidVyhnalik/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/DavidVyhnalik/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/lm/lmr17.pfb><C:/Users/DavidVyhnalik/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/DavidVyhnalik/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/DavidVy
+hnalik/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmss12.pfb><C:/Users
+/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pf
+b><C:/Users/DavidVyhnalik/AppData/Local/Programs/MiKTeX/fonts/type1/urw/helveti
+c/uhvr8a.pfb>
+Output written on thesis.pdf (39 pages, 5533437 bytes).
 PDF statistics:
- 452 PDF objects out of 1000 (max. 8388607)
- 101 named destinations out of 1000 (max. 500000)
- 48853 words of extra memory for PDF output out of 51595 (max. 10000000)
+ 458 PDF objects out of 1000 (max. 8388607)
+ 114 named destinations out of 1000 (max. 500000)
+ 52949 words of extra memory for PDF output out of 61914 (max. 10000000)
 

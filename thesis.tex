@@ -11,6 +11,7 @@
 \usepackage{mathtools}  % Further extensions of mathematical typesetting.
 \usepackage{microtype}  % Small-scale typographic enhancements.
 \usepackage[inline]{enumitem} % User control over the layout of lists (itemize, enumerate, description).
+\setlist{itemsep=2pt, parsep=2pt, topsep=2pt, partopsep=0pt}
 \usepackage{multirow}   % Allows table elements to span several rows.
 \usepackage{booktabs}   % Improves the typesettings of tables.
 \usepackage{subcaption} % Allows the use of subfigures and enables their referencing.
@@ -22,6 +23,16 @@
 \usepackage{hyperref}  % Enables cross linking in the electronic document version. This package has to be included second to last.
 \usepackage[acronym,toc]{glossaries} % Enables the generation of glossaries and lists fo acronyms. This package has to be included last.
 % Define convenience functions to use the author name and the thesis title in the PDF document properties.
+\newcommand{\COzwei}{CO\textsubscript{2}} % CO2 as text: upright and bold inside \textbf.
+\newcommand{\GameName}{\COzwei{}-Control Operation\textsubscript{2}}
+% Label for list items without numbers: \ref then prints the given name and links to the item.
+\makeatletter
+\newcommand{\itemlabel}[2]{%
+  \phantomsection%
+  \def\@currentlabel{#2}%
+  \def\@currentlabelname{#2}%
+  \label{#1}}
+\makeatother
 \newcommand{\authorname}{David-Michael Vyhnalik} % The author name without titles.
 \newcommand{\thesistitle}{Collaborative vs competitive game design and there interactions} % The title of the thesis. The English version should be used, if it exists.
 
@@ -155,13 +166,13 @@ Die Grundidee des Spiels ist es, den Spieler:innen zu vermitteln, wie schwer es 
 Ein weiteres Lernziel ist es, dass frühe Entscheidungen einen großen Einfluss auf den zukünftigen Verlauf haben. Denn wenn zu Beginn sich die Mehrheit auf Profitmaximierung und nicht auf die Grundversorgung achtet, dann ist das Spiel schnell vorbei mit dem Untergang der Welt und einer Niederlage für alle.
 \section{Spielübersicht}\label{sec:overview}
 \subsection{Aufbau}
-In $CO_{2}-Control Operation_{2}$ spielt jede Person ein Unternehmen, das versucht, das meiste Geld zu verdienen. Es werden 10 Runden gespielt und das Unternehmen mit dem meisten Geld gewinnt das Spiel. Jedoch erzeugen die meisten Betriebe jede Runde $CO_{2}$ und wenn zu viel davon in die Atmosphäre gelangt, ist das Spiel sofort vorbei und alle haben das Spiel verloren.\\
-Als Ressourcen gibt es Energie, Bäume, $CO_{2}$ und Punkte (Münzen).
+In \GameName{} spielt jede Person ein Unternehmen, das versucht, das meiste Geld zu verdienen. Es werden 10 Runden gespielt und das Unternehmen mit dem meisten Geld gewinnt das Spiel. Jedoch erzeugen die meisten Betriebe jede Runde \COzwei{} und wenn zu viel davon in die Atmosphäre gelangt, ist das Spiel sofort vorbei und alle haben das Spiel verloren.\\
+Als Ressourcen gibt es Energie, Bäume, \COzwei{} und Punkte (Münzen).
 \begin{itemize}
-    \item\label{Points} \textbf{Punkte:}\\ Stellt das Geld der Unternehmen dar. Um neue Betriebe zu bauen, muss ein Unternehmen Punkte ausgeben (investieren). Punkte dürfen niemals negativ werden, somit können Betriebe, die mehr kosten als ein Unternehmen besitzt, nicht gebaut werden.
-    \item\label{Energy} \textbf{Energie:}\\ Energie wird von Kraftwerken erzeugt und viele Betriebe benötigen diese um aktiviert zu werden. Verwendete Energie erzeugt jede Runde Punkte für die:den Besitzer:in des Kraftwerkes im Verhältnis 1:1.  \ref{fig:powerplant}
-    \item\label{Wood}  \textbf{Bäume:}\\ Bäume werden zur Herstellung von Betrieben gebaut und haben einen endlichen Vorrat. Alle Unternehmen teilen sich den selben Vorrat und wenn derzeit nicht genügend verfügbar ist um einen bestimmten Betrieb zu bauen, kann dieser auch nicht gebaut werden. Bäume aus den Vorrat zu entnehmen (kaufen) kostet einen Punkt und Bäume in den Vorrat zu bringen (verkaufen), erzeugt einen Punkt \ref{fig:wood}. Es gibt eine maximale Menge von Bäumen im Vorrat und jeder weitere erzeugte Baum wird ignoriert und erzeugt keine Punkte.
-    \item\label{Co2} \textbf{$CO_{2}$:}\\ Stellt den $CO_{2}$-Gehalt in der Atmosphäre da, wenn dieser das Maximum erreicht ist das Spiel sofort vorbei.  
+    \item[\textbf{Punkte:}]\itemlabel{Points}{Punkte} Stellt das Geld der Unternehmen dar. Um neue Betriebe zu bauen, muss ein Unternehmen Punkte ausgeben (investieren). Punkte dürfen niemals negativ werden, somit können Betriebe, die mehr kosten als ein Unternehmen besitzt, nicht gebaut werden.
+    \item[\textbf{Energie:}]\itemlabel{Energy}{Energie} Energie wird von Kraftwerken erzeugt und viele Betriebe benötigen diese um aktiviert zu werden. Verwendete Energie erzeugt jede Runde Punkte für die:den Besitzer:in des Kraftwerkes im Verhältnis 1:1 (siehe Abbildung~\ref{fig:powerplant}).
+    \item[\textbf{Bäume:}]\itemlabel{Wood}{Bäume} Bäume werden zur Herstellung von Betrieben gebaut und haben einen endlichen Vorrat. Alle Unternehmen teilen sich den selben Vorrat und wenn derzeit nicht genügend verfügbar ist um einen bestimmten Betrieb zu bauen, kann dieser auch nicht gebaut werden. Bäume aus den Vorrat zu entnehmen (kaufen) kostet einen Punkt und Bäume in den Vorrat zu bringen (verkaufen), erzeugt einen Punkt (siehe Abbildung~\ref{fig:wood}). Es gibt eine maximale Menge von Bäumen im Vorrat und jeder weitere erzeugte Baum wird ignoriert und erzeugt keine Punkte.
+    \item[\textbf{\COzwei{}:}]\itemlabel{Co2}{\COzwei{}} Stellt den \COzwei{}-Gehalt in der Atmosphäre da, wenn dieser das Maximum erreicht ist das Spiel sofort vorbei.  
 \end{itemize}
 \subsection{Spielbrett}
 \begin{figure}[H]
@@ -170,20 +181,20 @@ Als Ressourcen gibt es Energie, Bäume, $CO_{2}$ und Punkte (Münzen).
 \caption{Bild vom Spielplan}
 \label{fig:board}
 \end{figure}
-Auf dem Spielbrett \ref{fig:board} werden die meisten Ressourcen und andere wichtige Spielelemente markiert und angezeigt:
+Auf dem Spielbrett (siehe Abbildung~\ref{fig:board}) werden die meisten Ressourcen und andere wichtige Spielelemente markiert und angezeigt:
 \begin{itemize}
-    \item\label{PointsTracking} \textbf{Punkte:}\\ Die Punkte \ref{Points} werden am Rand des Spielbretts mithilfe eines farbigen Steines für jede:n Spieler:in individuell markiert.
-    \item\label{WoodTracking} \textbf{Bäume:}\\ Die aktuelle Menge an Bäumen \ref{Wood} werden durch einen Stein markiert und können nie weniger als 0 und größer als 15 sein.
-    \item\label{Co2Tracking} \textbf{$CO_{2}$:}\\ Der $C0_{2}$-Gehalt \ref{Co2} wird mithilfe eines Steines im Thermometer markiert. Der Wert kann niemals kleiner als 0 sein und sobald dieser +10 erreicht ist das Spiel sofort vorbei.
-    \item \label{Rounds}\textbf{Runde:}\\ Die Rundenanzeige stellt die aktuelle Runde dar. Am Ende der 10. Runde ist das Spiel vorbei.
-    \item \label{Legend}\textbf{Legende:}\\ Die Legende Listet die Symbole und deren Bedeutung auf
+    \item[\textbf{Punkte:}]\itemlabel{PointsTracking}{Punkte} Die Punkte (siehe \ref{Points}) werden am Rand des Spielbretts mithilfe eines farbigen Steines für jede:n Spieler:in individuell markiert.
+    \item[\textbf{Bäume:}]\itemlabel{WoodTracking}{Bäume} Die aktuelle Menge an Bäumen (siehe \ref{Wood}) wird durch einen Stein markiert und kann nie kleiner als 0 und nie größer als 15 sein.
+    \item[\textbf{\COzwei{}:}]\itemlabel{Co2Tracking}{\COzwei{}} Der \COzwei{}-Gehalt (siehe \ref{Co2}) wird mithilfe eines Steines im Thermometer markiert. Der Wert kann niemals kleiner als 0 sein, und sobald er +10 erreicht, ist das Spiel sofort vorbei.
+    \item[\textbf{Runde:}]\itemlabel{Rounds}{Runde} Die Rundenanzeige stellt die aktuelle Runde dar. Am Ende der 10. Runde ist das Spiel vorbei.
+    \item[\textbf{Legende:}]\itemlabel{Legend}{Legende} Die Legende listet die Symbole und deren Bedeutung auf.
 \end{itemize}
 \subsection{Karten}
-Die Karten stellen den Hauptteil des Spiels da. In jeder Runde darf jede:r Spieler:in eine Karte spielen und deren Kosten zahlen. Nachdem jede:r dies getan hat generieren alle gespielten Karten von dieser und aller vorherigen Runden Bäume \ref{Wood}, Punkte \ref{Points}und $CO_{2}$  \ref{Co2}. Betriebe die Energie Benötigen müssen an ein Kraftwerk angelegt werden das noch Energie übrig hat, um den neuen Betrieb zu versorgen. Es ist möglich einen Betrieb zu bauen der noch nicht versorgt werden kann, jedoch kann dieser nichts produzieren solange dieser nicht versorgt wird.\\
+Die Karten stellen den Hauptteil des Spiels da. In jeder Runde darf jede:r Spieler:in eine Karte spielen und deren Kosten zahlen. Nachdem jede:r dies getan hat generieren alle gespielten Karten von dieser und aller vorherigen Runden \ref{Wood}, \ref{Points} und \ref{Co2}. Betriebe die \ref{Energy} benötigen müssen an ein Kraftwerk angelegt werden das noch Energie übrig hat, um den neuen Betrieb zu versorgen. Es ist möglich einen Betrieb zu bauen der noch nicht versorgt werden kann, jedoch kann dieser nichts produzieren solange dieser nicht versorgt wird.\\
 
 Es existieren verschiedene Arten von Karten:
 \begin{itemize}
-    \item \label{powerplant} \textbf{Kraftwerke:}
+    \item[\textbf{Kraftwerke:}]\itemlabel{powerplant}{Kraftwerke} 
         \begin{figure}[H]
             \centering
             \includegraphics[width=40mm]{graphics/Kraftwerke.png}
@@ -191,7 +202,7 @@ Es existieren verschiedene Arten von Karten:
             \label{fig:powerplant}
         \end{figure}
         Kraftwerke erzeugen elektrische Energie, die von Betrieben verwendet wird. Kraftwerke erzeugen Emissionen \textit{(Wolke unten Links)} und Energie \textit{(Dreieck unten Rechts)}.
-    \item \label{production} \textbf{Betriebe:}
+    \item[\textbf{Betriebe:}]\itemlabel{production}{Betriebe} 
         \begin{figure}[H]
             \centering
             \includegraphics[width=50mm]{graphics/Produktion.png}
@@ -202,24 +213,24 @@ Es existieren verschiedene Arten von Karten:
         \newline
         Im unteren Teil werden die Erzeugnisse dargestellt, die jede Runde erzeugt werden, wenn genug Energie vorhanden ist.\\
         Unten Links werden die Emissionen angezeigt.\\
-        Unten Mitte wird das Holz angezeigt das erzeugt wird \textit{(+ mögliche Münzen für das Verkaufen des Holzes \ref{Wood})}\\
+        Unten Mitte wird das Holz angezeigt das erzeugt wird \textit{(+ mögliche Münzen für das Verkaufen des Holzes, siehe \ref{Wood})}\\
         Unten Rechts werden die Münzen angezeigt.
-    \item \label{forest} \textbf{Wälder:}
+    \item[\textbf{Wälder:}]\itemlabel{forest}{Wälder} 
         \begin{figure}[H]
             \centering
             \includegraphics[width=50mm]{graphics/Wald.png}
             \caption{Wälder}
             \label{fig:wood}
         \end{figure}
-        Wälder sind vom Aufbau genauso wie Betriebe \ref{production} nur mit dem Unterschied, dass diese Emissionen aus der Atmosphäre entfernen.
-    \item \label{fusion} \textbf{Fusionen:}
+        Wälder sind vom Aufbau genauso wie Betriebe (siehe \ref{production}), nur mit dem Unterschied, dass diese Emissionen aus der Atmosphäre entfernen.
+    \item[\textbf{Fusionen:}]\itemlabel{fusion}{Fusionen} 
     \begin{figure}[H]
         \centering
         \includegraphics[width=23mm]{graphics/FusionCard.png}
         \caption{Fusion}
         \label{fig:Fusion}
     \end{figure}
-    Fusionskarten sind spezielle Karten, die gebaut werden können indem 3 eigene Grundkarten vom Spiel entfernt werden um eine verbesserte Version dieser Karte zu bauen. \textit{Wie hier zu sehen \ref{fig:Fusion} können 3 Solar Plants zu einer Solar Farm verbessert werden.}
+    Fusionskarten sind spezielle Karten, die gebaut werden können indem 3 eigene Grundkarten vom Spiel entfernt werden um eine verbesserte Version dieser Karte zu bauen. \textit{Wie in Abbildung~\ref{fig:Fusion} zu sehen, können 3 Solar Plants zu einer Solar Farm verbessert werden.}
 \end{itemize}
 
 \subsection{Design}
@@ -248,10 +259,10 @@ Wir haben mit mehreren Gruppen den ersten Prototyp getestet. Dabei haben wir die
 Die Testpersonen hatten 45 Minuten Zeit, die Regeln zu lesen, zu verstehen und dann das Spiel zu spielen.\\
 Bei den Tests ist uns aufgefallen, dass es für die meisten sehr schwer war, die Regeln zu verstehen. Wir mussten öfters einschreiten, um Unklarheiten zu klären. Dies hatte unserer Auffassung nach 2 Gründe. 1. Waren die Regeln noch nicht klar genug formuliert und 2. Waren es zu viele unabhängige Systeme, die ineinander greifen. Damit war es schwierig, das Spiel in 45 Minuten zu verstehen und auch gleich zu spielen.\\ \newline
 Während dem Spiel ist uns aufgefallen, dass sehr egoistisch gespielt worden ist.
-Die verbreitetste Strategie war, möglichst viele Ressourcen für sich zu verwenden, damit die anderen nichts bauen können. Es wurde nicht versucht, Abmachungen einzugehen, oder auf eine andere Weise das $CO_{2}$ zu reduzieren. In einigen Fällen ist es sogar passiert, wenn eine Person weiter hinten war, die $CO_{2}$-Leiste absichtlich hinaufzutreiben, damit niemand gewinnt.
+Die verbreitetste Strategie war, möglichst viele Ressourcen für sich zu verwenden, damit die anderen nichts bauen können. Es wurde nicht versucht, Abmachungen einzugehen, oder auf eine andere Weise das \COzwei{} zu reduzieren. In einigen Fällen ist es sogar passiert, wenn eine Person weiter hinten war, die \COzwei{}-Leiste absichtlich hinaufzutreiben, damit niemand gewinnt.
 \section{2. Prototyp}
 In unserem 2. Prototyp vereinfachten wir die Regeln. Der Markt war zu komplex für den Umfang unseres Spiels und hier traten die häufigsten Verwirrungen auf.\\
-Außerdem haben wir in den Regeln explizit erwähnt, dass die Spieler:innen mit Zusammenarbeit und Abkommen verhindern sollen, den $CO_{2}$-Pegel auf das Maximum zu bringen. Wir erhofften somit ein kooperativeres Spielerlebnis. 
+Außerdem haben wir in den Regeln explizit erwähnt, dass die Spieler:innen mit Zusammenarbeit und Abkommen verhindern sollen, den \COzwei{}-Pegel auf das Maximum zu bringen. Wir erhofften somit ein kooperativeres Spielerlebnis. 
 \subsection{Aufbau}
 \begin{figure}[H]
     \centering
@@ -267,18 +278,18 @@ Außerdem haben wir in den Regeln explizit erwähnt, dass die Spieler:innen mit 
     \item Eine Punkte-Leiste wurde eingebaut, damit nun für alle besser ersichtlich ist, wie viele Punkte jede:r besitzt.
 \end{itemize}
 \subsection{Beobachtungen beim Spieltest}
-Die Tests wurden identisch zu den Tests im ersten Prototyp durchgeführt. \ref{Testdescription} 
+Die Tests wurden identisch zu den Tests im ersten Prototyp durchgeführt (siehe Abschnitt~\ref{Testdescription}). 
 Durch das Vereinfachen der Regeln wurde das Spiel besser und schneller verstanden. Das Erschaffen von mehr Wald wurde oft ignoriert. Es führte dazu, dass das Spiel sehr schnell endete. In den meisten Fällen endete es in der 2. oder 3. Runde.
 \section{Finale Version}
 \subsection{Aufbau}
-Der Aufbau des Spiels wird hier \ref{sec:overview} im Detail beschrieben.
+Der Aufbau des Spiels wird in Abschnitt~\ref{sec:overview} im Detail beschrieben.
 \subsection{Regelanpassungen}
 \begin{itemize}
-    \item Es wurden Fusionskarten \ref{fusion} hinzugefügt. Unsere Überlegung war, wie wir es schaffen das die Spieler:innen mehr Wald bauen, obwohl ihnen der Wald keinen Vorteil zu der Konkurrenz bietet. Da hatten wir die Idee, dass es sich gut anfühlt auf was größeres hin zubauen. Also führten wir die Fusionskarten ein, die 3 Wäldern in einen Dschungel verwandeln. Diese Mechanik haben wir dann auf weiter Kartentypen erweitert.
+    \item Es wurden Fusionskarten (siehe \ref{fusion}) hinzugefügt. Unsere Überlegung war, wie wir es schaffen das die Spieler:innen mehr Wald bauen, obwohl ihnen der Wald keinen Vorteil zu der Konkurrenz bietet. Da hatten wir die Idee, dass es sich gut anfühlt auf was größeres hin zubauen. Also führten wir die Fusionskarten ein, die 3 Wäldern in einen Dschungel verwandeln. Diese Mechanik haben wir dann auf weiter Kartentypen erweitert.
     \item Artwork und Design wurden festgelegt.
 \end{itemize}
 \section{Beobachtungen beim Spieltest der finalen Version}
-In der letzten Iteration wurde viel mehr der Wald gebaut als in den vorherigen. Außerdem wurde das Spiel viel seltener frühzeitig wegen des $CO_{2}$  beendet, auch unter Gruppen, die das Spiel zum ersten Mal spielten.
+In der letzten Iteration wurde viel mehr der Wald gebaut als in den vorherigen. Außerdem wurde das Spiel viel seltener frühzeitig wegen des \COzwei{}  beendet, auch unter Gruppen, die das Spiel zum ersten Mal spielten.
 Verhandlungen unter den Spieler:innen nahmen jedoch ab. 
 
 \chapter{Auswertung}
